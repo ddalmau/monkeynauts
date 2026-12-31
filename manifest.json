@@ -1,0 +1,16 @@
+{
+  "name": "Monkeynauts",
+  "short_name": "Monkeynauts",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#89d5fa",
+  "theme_color": "#243c59",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
